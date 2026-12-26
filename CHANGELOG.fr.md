@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=c040d790348bdd21efc3bcb0c081d3ff242f43dee8fdfd6c9ec3d872c7bb6dbc -->
+<!-- phil-dev source-sha256=518c7df7bf3f1d21cdbd2405b7a5cd16c0f188655e242671859c5b170190bc96 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,16 @@
 Tous les changements notables de `tilttek/fantasy-calendar` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.0-alpha - 2026-12-26
+
+### Ajouté
+
+- `Earth\MoonHorizon` et `Earth\Place`, pour une campagne sur Terre : le prochain lever de lune après un moment à un
+  lieu, peu importe les minuits qui les séparent, si la lune est levée, et le lever et le coucher d'un jour civil, dans
+  le fuseau horaire du moment, de l'an 1000 à l'an 2999.
+- `Earth\MoonDay` et `Earth\MoonPresence` : un jour où la lune franchit l'horizon, reste au-dessus ou reste
+  au-dessous.
 
 ## 0.1.1-alpha - 2026-12-15
 
